@@ -1,0 +1,1 @@
+Portfolio images are included in this folder. Keep these filenames unchanged because index.html references them.\n
